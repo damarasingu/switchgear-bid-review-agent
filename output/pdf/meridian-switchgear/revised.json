@@ -1,0 +1,35 @@
+{
+  "spec_pdf": "output/pdf/meridian-switchgear/project-spec.pdf",
+  "quotes": [
+    {
+      "bid_id": "A",
+      "quote_pdf": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+      "technical_pdfs": [
+        "output/pdf/meridian-switchgear/bid-a-technical.pdf"
+      ],
+      "commercial_pdfs": [
+        "output/pdf/meridian-switchgear/bid-a-scope.pdf"
+      ]
+    },
+    {
+      "bid_id": "B",
+      "quote_pdf": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+      "technical_pdfs": [
+        "output/pdf/meridian-switchgear/bid-b-technical.pdf"
+      ],
+      "commercial_pdfs": [
+        "output/pdf/meridian-switchgear/bid-b-scope.pdf"
+      ]
+    },
+    {
+      "bid_id": "C",
+      "quote_pdf": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+      "technical_pdfs": [
+        "output/pdf/meridian-switchgear/bid-c-technical.pdf"
+      ],
+      "commercial_pdfs": [
+        "output/pdf/meridian-switchgear/bid-c-scope.pdf"
+      ]
+    }
+  ]
+}

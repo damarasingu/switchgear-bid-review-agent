@@ -1,0 +1,541 @@
+{
+  "recommendation": {
+    "bid_id": "A",
+    "status": "recommend_award_review",
+    "reason": "Lowest comparable price among bids with verified mandatory scope and ratings."
+  },
+  "elapsed_seconds": 2.234,
+  "estimated_usd": 0.0,
+  "leveling": {
+    "bids": [
+      {
+        "bid_id": "A",
+        "quote_pdf": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+        "technical_pdfs": [
+          "output/pdf/meridian-switchgear/bid-a-technical.pdf"
+        ],
+        "commercial_pdfs": [
+          "output/pdf/meridian-switchgear/bid-a-scope.pdf"
+        ],
+        "configurations": [
+          {
+            "kind": "configuration",
+            "name": "offered assembly",
+            "value": "FIXTURE-A2500",
+            "evidence": {
+              "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+              "page": 1,
+              "block_id": "1:5",
+              "excerpt": "Configuration | offered assembly | FIXTURE-A2500"
+            }
+          }
+        ],
+        "findings": [
+          {
+            "item": "base price",
+            "status": "verified",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Base offer                 | 1 lineup      | INR 4,900,000"
+              }
+            ],
+            "detail": "Quoted base price.",
+            "human_review_required": false
+          },
+          {
+            "item": "commissioning",
+            "status": "priced_option",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "Scope | commissioning | Required"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-scope.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "On-site commissioning is excluded in the base price."
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Add-on: commissioning      | 1 visit       | INR 320,000"
+              }
+            ],
+            "detail": "Add INR 320000 to compare on the required scope.",
+            "human_review_required": false
+          }
+        ],
+        "quoted_price": "4900000",
+        "comparable_price": "5220000",
+        "currency": "INR"
+      },
+      {
+        "bid_id": "B",
+        "quote_pdf": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+        "technical_pdfs": [
+          "output/pdf/meridian-switchgear/bid-b-technical.pdf"
+        ],
+        "commercial_pdfs": [
+          "output/pdf/meridian-switchgear/bid-b-scope.pdf"
+        ],
+        "configurations": [
+          {
+            "kind": "configuration",
+            "name": "offered assembly",
+            "value": "FIXTURE-B2500",
+            "evidence": {
+              "document": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+              "page": 1,
+              "block_id": "1:5",
+              "excerpt": "Configuration | offered assembly | FIXTURE-B2500"
+            }
+          }
+        ],
+        "findings": [
+          {
+            "item": "base price",
+            "status": "verified",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Base offer                 | 1 lineup      | INR 5,400,000"
+              }
+            ],
+            "detail": "Quoted base price.",
+            "human_review_required": false
+          },
+          {
+            "item": "commissioning",
+            "status": "included",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "Scope | commissioning | Required"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-scope.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "On-site commissioning is included in the base price."
+              }
+            ],
+            "detail": "Included in the offer.",
+            "human_review_required": false
+          }
+        ],
+        "quoted_price": "5400000",
+        "comparable_price": "5400000",
+        "currency": "INR"
+      },
+      {
+        "bid_id": "C",
+        "quote_pdf": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+        "technical_pdfs": [
+          "output/pdf/meridian-switchgear/bid-c-technical.pdf"
+        ],
+        "commercial_pdfs": [
+          "output/pdf/meridian-switchgear/bid-c-scope.pdf"
+        ],
+        "configurations": [
+          {
+            "kind": "configuration",
+            "name": "offered assembly",
+            "value": "FIXTURE-C2500",
+            "evidence": {
+              "document": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+              "page": 1,
+              "block_id": "1:5",
+              "excerpt": "Configuration | offered assembly | FIXTURE-C2500"
+            }
+          }
+        ],
+        "findings": [
+          {
+            "item": "base price",
+            "status": "verified",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Base offer                 | 1 lineup      | INR 4,700,000"
+              }
+            ],
+            "detail": "Quoted base price.",
+            "human_review_required": false
+          },
+          {
+            "item": "commissioning",
+            "status": "included",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "Scope | commissioning | Required"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-scope.pdf",
+                "page": 1,
+                "block_id": "1:6",
+                "excerpt": "On-site commissioning is included in the base price."
+              }
+            ],
+            "detail": "Included in the offer.",
+            "human_review_required": false
+          }
+        ],
+        "quoted_price": "4700000",
+        "comparable_price": "4700000",
+        "currency": "INR"
+      }
+    ],
+    "metrics": {
+      "model": "sample line parser",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "elapsed_seconds": 0.068
+    }
+  },
+  "compliance": {
+    "bids": [
+      {
+        "bid_id": "A",
+        "findings": [
+          {
+            "item": "voltage",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Requirement | voltage                   | 480 V"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Rating | voltage                   | 480 V"
+              }
+            ],
+            "detail": "Required 480 V; documented 480 V.",
+            "human_review_required": false
+          },
+          {
+            "item": "continuous current",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Requirement | continuous current        | minimum 2500 A"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Rating | continuous current        | 2500 A"
+              }
+            ],
+            "detail": "Required minimum 2500 A; documented 2500 A.",
+            "human_review_required": false
+          },
+          {
+            "item": "short-circuit withstand",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Requirement | short-circuit withstand   | minimum 85 kA"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-r1.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-A2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-a-technical.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Rating | short-circuit withstand   | 85 kA"
+              }
+            ],
+            "detail": "Required minimum 85 kA; documented 85 kA.",
+            "human_review_required": false
+          }
+        ]
+      },
+      {
+        "bid_id": "B",
+        "findings": [
+          {
+            "item": "voltage",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Requirement | voltage                   | 480 V"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Rating | voltage                   | 480 V"
+              }
+            ],
+            "detail": "Required 480 V; documented 480 V.",
+            "human_review_required": false
+          },
+          {
+            "item": "continuous current",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Requirement | continuous current        | minimum 2500 A"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Rating | continuous current        | 2500 A"
+              }
+            ],
+            "detail": "Required minimum 2500 A; documented 2500 A.",
+            "human_review_required": false
+          },
+          {
+            "item": "short-circuit withstand",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Requirement | short-circuit withstand   | minimum 85 kA"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-B2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-b-technical.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Rating | short-circuit withstand   | 100 kA"
+              }
+            ],
+            "detail": "Required minimum 85 kA; documented 100 kA.",
+            "human_review_required": false
+          }
+        ]
+      },
+      {
+        "bid_id": "C",
+        "findings": [
+          {
+            "item": "voltage",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Requirement | voltage                   | 480 V"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 2,
+                "block_id": "2:5",
+                "excerpt": "Rating | voltage                   | 480 V"
+              }
+            ],
+            "detail": "Required 480 V; documented 480 V.",
+            "human_review_required": false
+          },
+          {
+            "item": "continuous current",
+            "status": "meets",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Requirement | continuous current        | minimum 2500 A"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 2,
+                "block_id": "2:6",
+                "excerpt": "Rating | continuous current        | 2500 A"
+              }
+            ],
+            "detail": "Required minimum 2500 A; documented 2500 A.",
+            "human_review_required": false
+          },
+          {
+            "item": "short-circuit withstand",
+            "status": "deviates",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "document": "output/pdf/meridian-switchgear/project-spec.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Requirement | short-circuit withstand   | minimum 85 kA"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-r0.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | offered assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 1,
+                "block_id": "1:5",
+                "excerpt": "Configuration | assembly | FIXTURE-C2500"
+              },
+              {
+                "document": "output/pdf/meridian-switchgear/bid-c-technical.pdf",
+                "page": 2,
+                "block_id": "2:7",
+                "excerpt": "Rating | short-circuit withstand   | 65 kA"
+              }
+            ],
+            "detail": "Required minimum 85 kA; documented 65 kA.",
+            "human_review_required": false
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "model": "sample line parser",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_usd": 0.0,
+      "elapsed_seconds": 0.06
+    }
+  }
+}

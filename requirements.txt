@@ -1,0 +1,8 @@
+mcp==2.1.1
+pydantic==2.13.4
+pypdf==6.9.2
+reportlab==5.0.1
+streamlit==1.66.1
+fastapi==0.141.1
+python-multipart==0.0.32
+uvicorn==0.52.1

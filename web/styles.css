@@ -1,0 +1,65 @@
+:root{color-scheme:light;font-family:Inter,"Segoe UI",sans-serif;color:#172c38;background:#f3f7f8;--ink:#142f3b;--muted:#4c6670;--line:#dce7e8;--accent:#08756e}
+*{box-sizing:border-box}
+body{margin:0}
+[hidden]{display:none!important}
+.shell{min-height:100vh;display:grid;grid-template-columns:238px minmax(0,1fr)}
+aside{background:#102c37;color:white;padding:30px 20px}
+.brand{display:flex;align-items:center;gap:12px;font-size:1.1rem;font-weight:700;line-height:1.25;margin:0 4px 44px}
+.brand small{color:#b6cbd0;font-size:.78rem;font-weight:500}
+.mark{display:grid;place-items:center;background:#d0f4ea;color:#15584f;width:40px;height:40px;border-radius:12px}
+nav{display:grid;gap:7px}
+button,select,input{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:wait;opacity:.65}
+nav button{border:0;background:transparent;color:#c4dae1;padding:12px 14px;text-align:left;border-radius:9px}
+nav button[aria-current]{background:#24515a;color:#fff;font-weight:650}
+nav button:hover{background:#284955}
+main{width:100%;max-width:1370px;margin:0 auto;padding:45px clamp(22px,5vw,68px) 70px}
+header,.section-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{margin-bottom:29px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;color:var(--ink)}
+h2{font-size:1.25rem}
+h3{font-size:1.05rem}
+header p,.hint{color:var(--muted);margin-top:7px;line-height:1.5}
+.primary,.secondary,.quiet{border-radius:9px;padding:10px 15px;font-weight:650;min-height:42px}
+.primary{background:var(--accent);color:white;border:1px solid var(--accent)}
+.secondary{background:#fff;border:1px solid #cbdadc;color:var(--ink)}
+.quiet{background:transparent;border:0;color:var(--muted)}
+.primary:hover{background:#06615b}
+.secondary:hover{background:#edf7f5}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #24978f;outline-offset:3px}
+.panel,.bid-card,details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.panel,.bid-card{padding:21px}
+.setup,.file-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:8px;font-weight:650;font-size:.9rem}
+input,select{width:100%;min-width:0;border:1px solid #cbdadc;border-radius:8px;padding:10px;background:#f9fbfb;color:var(--ink);font-size:.9rem}
+input::file-selector-button{border:0;background:#e0efee;padding:5px 8px;border-radius:5px;color:#185a54;margin-right:8px;cursor:pointer}
+.section-heading{margin:25px 0 13px}
+#bid-inputs{display:grid;gap:12px}
+.bid-input-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.controls{margin-top:20px}
+#status{background:#e5f3ef;border:1px solid #cadfd9;padding:14px;border-radius:10px;margin:16px 0}
+#status.error,.hold{background:#fff3df;border-color:#eed8b3;color:#764a11}
+.decision{background:#e5f5ef;border:1px solid #c4e5db;border-radius:14px;padding:22px;margin-bottom:24px}
+.decision p{margin-top:7px;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px;margin:13px 0 24px}
+.bid-card h3{margin-bottom:12px}
+.bid-card dl{margin:13px 0;display:grid;gap:9px}
+.bid-card dl div{display:flex;justify-content:space-between;gap:12px}
+dt{color:var(--muted)} dd{margin:0;font-weight:650}
+.badge{display:inline-block;background:#e7f0f2;color:#274e5b;border-radius:20px;padding:5px 10px;font-size:.82rem;font-weight:650}
+.badge.meets,.badge.verified,.badge.included{background:#dcf2e7;color:#185e42}
+.badge.needs_review{background:#fff0d8;color:#754810}
+.badge.deviates{background:#fce3e2;color:#8d292b}
+.actions{border-top:1px solid var(--line);padding-top:10px;line-height:1.5}
+.actions ul{margin:5px 0 0;padding-left:20px}
+details{margin:9px 0;overflow:hidden}
+summary{display:flex;align-items:center;gap:12px;cursor:pointer;padding:14px 16px;font-weight:650}
+summary::before{content:"+";color:var(--accent)}
+details[open] summary::before{content:"−"}
+summary .badge{margin-left:auto}
+.finding-body{padding:0 16px 16px;line-height:1.5}
+blockquote{margin:8px 0 12px;border-left:3px solid #99c6c3;padding-left:12px;overflow-wrap:anywhere}
+#finding-content h2{margin:20px 0 10px}
+@media(max-width:760px){.shell{display:block}aside{padding:16px}.brand{margin:0 0 14px}nav{display:flex;flex-wrap:wrap}nav button{flex:1;text-align:center}main{padding:24px 16px 50px}header{align-items:flex-start;flex-wrap:wrap}.setup,.file-grid{grid-template-columns:1fr}}

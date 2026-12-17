@@ -1,0 +1,15 @@
+{
+  "spec_pdf": "real-project/spec.pdf",
+  "quotes": [
+    {
+      "bid_id": "A",
+      "quote_pdf": "real-project/quote-a.pdf",
+      "technical_pdfs": ["real-project/submittal-a.pdf"]
+    },
+    {
+      "bid_id": "B",
+      "quote_pdf": "real-project/quote-b.pdf",
+      "technical_pdfs": ["real-project/submittal-b.pdf"]
+    }
+  ]
+}

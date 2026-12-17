@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switchgear Procurement Review</title>
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="brand"><span class="mark" aria-hidden="true">S</span><span>Switchgear<br><small>Procurement review</small></span></div>
+  <nav aria-label="Review navigation">
+    <button data-view="documents" aria-current="page">Documents</button>
+    <button data-view="overview">Overview</button>
+    <button data-view="findings">Findings</button>
+  </nav>
+</aside>
+<main>
+<section id="documents" class="view">
+  <header><div><h1>Documents</h1><p>Add the project spec and supplier bids for review.</p></div>
+    <button id="sample" class="secondary">Run sample package</button></header>
+  <form id="review-form">
+    <div class="panel setup">
+      <label>Project specification<input name="spec" type="file" accept=".pdf,application/pdf" required></label>
+      <label>Gemini API key<input name="gemini_key" type="password" autocomplete="off" placeholder="Use server key or enter your own"></label>
+    </div>
+    <div class="section-heading"><h2>Meridian test package</h2></div>
+    <div class="panel">
+      <p class="hint">Use Gemini to review the bundled PDFs for either quote revision.</p>
+      <div class="controls">
+        <button type="button" class="secondary" data-revision="original">Run original quote</button>
+        <button type="button" class="secondary" data-revision="revised">Run revised quote</button>
+      </div>
+    </div>
+    <div class="section-heading"><h2>Supplier bids</h2><button type="button" id="add-bid" class="secondary">Add bid</button></div>
+    <div id="bid-inputs"></div>
+    <div class="controls"><button class="primary" type="submit">Review bids</button></div>
+  </form>
+</section>
+<p id="status" role="status" hidden></p>
+<section id="overview" class="view" hidden>
+  <header><div><h1>Overview</h1><p>Compare scope, pricing, and technical readiness.</p></div>
+    <button id="download" class="secondary" hidden>Download JSON</button></header>
+  <div id="overview-content"></div>
+</section>
+<section id="findings" class="view" hidden>
+  <header><div><h1>Findings</h1><p>Inspect the reason and source for each decision.</p></div>
+    <label id="bid-filter" hidden>Supplier bid<select id="finding-bid"></select></label></header>
+  <div id="finding-content"></div>
+</section>
+</main>
+</div>
+</body>
+</html>
